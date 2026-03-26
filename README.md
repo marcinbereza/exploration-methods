@@ -9,6 +9,9 @@ In this repository, I explore key data analysis and modeling techniques through 
    - Descriptive statistics (measures of location, variability, dispersion, skewness, and correlation)
    - Data visualization using boxplots, histograms, probability plots (`probplot`), parallel coordinates, and scatter plots
    - Feature transformation analysis and group-level mean aggregation
+2. **`02_data_clustering.ipynb`**
+   - Define a clustering methods and reduction method
+   - K-Means and Hierarchical methods
 2. **Data Grouping & Clustering** *(planned)*
 3. **Decision Trees** *(planned)*
 4. **Neural Networks (CNNs & RNNs)** *(planned)*
