@@ -11,7 +11,8 @@ In this repository, I explore key data analysis and modeling techniques through 
    - Feature transformation analysis and group-level mean aggregation
 2. **`02_data_clustering.ipynb`**
    - Define a clustering methods and reduction method
-   - K-Means and Hierarchical methods
-2. **Data Grouping & Clustering** *(planned)*
-3. **Decision Trees** *(planned)*
-4. **Neural Networks (CNNs & RNNs)** *(planned)*
+   - K-Means and Hierarchical method
+3. **`03_decision_tree`**
+   - Decision / regression tree,
+   - Random forest / Gradient boosting
+   - Accuracy, Recall, Precision
