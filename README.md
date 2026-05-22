@@ -5,14 +5,24 @@ A collection of Jupyter notebooks documenting my hands-on practice with explorat
 In this repository, I explore key data analysis and modeling techniques through practical experiments - starting from descriptive statistics and data visualization, and progressing toward grouping, decision trees, and deep learning architectures (CNNs and RNNs).
 
 ## Notebooks & Topics
-1. **`01_descriptive_statistics_eda.ipynb`**
-   - Descriptive statistics (measures of location, variability, dispersion, skewness, and correlation)
-   - Data visualization using boxplots, histograms, probability plots (`probplot`), parallel coordinates, and scatter plots
-   - Feature transformation analysis and group-level mean aggregation
-2. **`02_data_clustering.ipynb`**
-   - Define a clustering methods and reduction method
-   - K-Means and Hierarchical method
-3. **`03_decision_tree`**
-   - Decision / regression tree,
-   - Random forest / Gradient boosting
-   - Accuracy, Recall, Precision
+**`01_descriptive_statistics_eda.ipynb`**
+- Descriptive statistics (measures of location, variability, dispersion, skewness, and correlation)
+- Data visualization using boxplots, histograms, probability plots (`probplot`), parallel coordinates, and scatter plots
+- Feature transformation analysis and group-level mean aggregation
+
+**`02_data_clustering.ipynb`**
+- Define a clustering methods and reduction method
+- K-Means and Hierarchical method
+
+**`03_decision_tree.ipynb`**
+- Data split / Grid search
+- Parameter optimalization
+- Accuracy, Recall, Precision, Confusion matrix
+- Data replication
+- Ensemble models: Random forest / Gradient boosting
+- Importance of variables
+
+**`04_multilayer_perceptron.ipynb`**
+- Define a multilayer perceptron / activation functions
+- Data split / Grid searchensemble machine learning model
+- single parameter model
