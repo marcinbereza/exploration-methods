@@ -26,3 +26,8 @@ In this repository, I explore key data analysis and modeling techniques through 
 - Define a multilayer perceptron / activation functions
 - Data split / Grid searchensemble machine learning model
 - single parameter model
+
+**`05_convolutional_neural_network.ipynb`**
+- Define layers of cnn model
+- Model convergence
+- Classification own writing
